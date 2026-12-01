@@ -16,6 +16,11 @@ Social-engineering drills that feel real. Holo runs the attack on your team firs
 
 [**Watch the 1:48 demo**](https://github.com/PersiaF04/pretext/releases/download/harness-videos-47/walkthrough.mp4): a live drill in split screen, with the trainee's screen on the left and Holo's side on the right.
 
+## Demo slides
+
+### **[Pretext Hackathon Demo Slides](https://docs.google.com/presentation/d/e/2PACX-1vRihHA_I-OyUOxPzXK-7yLtx3YmLC4KeZUsrpP2Nxn4iQlrleEGcB-uyKCjHymHHg/pub?start=false&loop=false&delayms=3000)**
+
+
 ## Try it live
 
 ### **[https://pretext-drill.vercel.app](https://pretext-drill.vercel.app)**
