@@ -9,57 +9,71 @@
   <img src="https://img.shields.io/badge/FastAPI-H%20Agents%20API-009688" alt="FastAPI + H Agents API">
 </p>
 
-<p align="center"><strong>ElevenLabs speaks. Holo acts. Incident.io responds. Cognee remembers.</strong><br>
-Social-engineering drills that feel real. Holo runs the attack on your team first, safely, and no two drills are the same.</p>
+<p align="center">
+  <strong>ElevenLabs speaks. Holo acts. Incident.io responds. Cognee remembers.</strong><br>
+  Social-engineering drills that feel real. Holo runs the attack on your team first, safely, and no two drills are the same.
+</p>
 
-## CContext, worked with the best guys ever, had to fork it and showcase it
+<p align="center">
+  <a href="https://pretext-drill.vercel.app"><strong>Try It Live</strong></a> ·
+  <a href="https://github.com/PersiaF04/pretext/releases/download/harness-videos-47/walkthrough.mp4"><strong>Demo Video (1:48)</strong></a> ·
+  <a href="https://docs.google.com/presentation/d/e/2PACX-1vRihHA_I-OyUOxPzXK-7yLtx3YmLC4KeZUsrpP2Nxn4iQlrleEGcB-uyKCjHymHHg/pub?start=false&loop=false&delayms=3000"><strong>Pitch Slides</strong></a> ·
+  <a href="https://showcase.hcompany.ai/s/p/gh-persiaf04-pretext/"><strong>H Factory Showcase</strong></a>
+</p>
 
-## Showcase on H Factory
+> **Team Showcase Fork:** Built at the H Company Computer Use Agents Hackathon in London (28 Nov 2026) with an awesome crew — [Mohammed-Karim](https://www.linkedin.com/in/karimkhaldi/) and [Persia](https://www.linkedin.com/in/persia-farzanehnia/).
 
-### **[Initial Submission](https://showcase.hcompany.ai/s/p/gh-persiaf04-pretext/)**
+---
 
-## Demo video
-
-[**Watch the 1:48 demo**](https://github.com/PersiaF04/pretext/releases/download/harness-videos-47/walkthrough.mp4): a live drill in split screen, with the trainee's screen on the left and Holo's side on the right.
-
-## Demo slides
-
-### **[Pretext Hackathon Demo Slides](https://docs.google.com/presentation/d/e/2PACX-1vRihHA_I-OyUOxPzXK-7yLtx3YmLC4KeZUsrpP2Nxn4iQlrleEGcB-uyKCjHymHHg/pub?start=false&loop=false&delayms=3000)**
-
-
-## Try it live
-
-### **[https://pretext-drill.vercel.app](https://pretext-drill.vercel.app)**
-
-One link. Press **Start a drill**, pick who you play, and do your job. Open the stage from the same page to watch Holo work.
-
-Live on 28 Nov 2026 from the team's laptop with real Holo sessions. Everything is fictional and nothing touches real systems. If the link is down, run it yourself (below): without keys it replays recorded Holo runs.
-
-## At a glance
+## At a Glance
 
 ![Pretext overview](docs/architecture/overview.svg)
 
-## The idea
+*Watch the [1:48 split-screen walkthrough](https://github.com/PersiaF04/pretext/releases/download/harness-videos-47/walkthrough.mp4): trainee desktop on the left, Holo's live browser execution on the right.*
 
-In November 2026 Binance reported the largest crypto theft on record, about $6.3B. No smart contract was hacked: attackers went around the cryptography with a fake job interview and a rigged coding test on a work laptop. Training videos and fake phishing emails don't prepare anyone for that.
+---
 
-Pretext re-enacts the attack, safely:
+## The Idea
 
-Holo, H Company's computer-use agent, plays **seven roles** in one drill, each visible live on the stage (its screen, clicks and reasoning):
+In November 2026, Binance reported the largest crypto theft on record (~$6.3B). No smart contract was hacked—attackers bypassed cryptography with a fake job interview and a rigged coding test on a work laptop. Static training videos and obvious phishing emails don't prepare engineers for that.
 
-1. **Recon:** reads the target's public footprint: a fictional persona, or in **Dare mode** the judge's own GitHub, plus their LinkedIn headline from a public search snippet.
-2. **Campaign:** sends the spear-phishing email itself, from the attacker's webmail.
-3. **Screen-share:** in a Teams-style interview, **ElevenLabs** voices recruiter "Sarah" (camera off, on the move) while Holo is her shared screen: the judge's GitHub, then the take-home repo.
-4. **Attacker:** after `setup.sh` runs, explores Tollbridge Exchange with the stolen session and reports each door it opens.
-5. **Coach:** reviews the trainee's inbox and points at every red flag.
-6. **Defender:** switches on the controls that would have stopped it.
-7. **Re-test:** attacks again to prove the doors are shut (act 4: "Same attack, 4 doors shut").
+**Pretext** re-enacts the full attack chain inside a fictional sandbox (Tollbridge Exchange & Halden Labs). **Holo**, H Company's computer-use agent, plays **seven roles** in a single drill—its browser, clicks, and reasoning visible live on stage:
 
-Meanwhile **Incident.io** fires a breach alert and a training ticket, **Zendesk** keeps one ticket per drill, and **Cognee** remembers which attacks worked so the next drill is different for each person. A live **trainee score** rates every decision.
+1. **Recon:** Reads the target's public footprint—a fictional persona, or in **Dare mode**, the participant's own GitHub plus LinkedIn headline from public search snippets.
+2. **Campaign:** Sends the tailored spear-phishing email itself from the attacker's webmail.
+3. **Screen-Share:** Inside a Teams-style interview, **ElevenLabs** voices recruiter *"Sarah"* (camera off, on the move) while Holo drives her shared screen—walking through the target's GitHub, then the take-home repo.
+4. **Attacker:** Once `setup.sh` runs, explores Tollbridge Exchange with the stolen session and reports every door it opens.
+5. **Coach:** Reviews the trainee's inbox and points out every red flag they missed.
+6. **Defender:** Enables the security controls that would have blocked the breach.
+7. **Re-test:** Re-runs the same attack to prove the doors are shut (*Act 4: "Same attack, 4 doors shut"*).
 
-Everything in the simulated world is fictional; the trainee's camera preview never leaves their browser.
+| Integration | Role in Pretext |
+| :--- | :--- |
+| **H Company (Holo)** | Executes all 7 browser-agent roles live on `/stage` |
+| **ElevenLabs** | Voices recruiter *"Sarah"* inside the browser call |
+| **Incident.io** | Fires a breach alert and follow-up training ticket |
+| **Zendesk** | Tracks one internal ticket per drill (`pretext-breach` / `pretext-held`) |
+| **Cognee** | Remembers which attacks worked so the next drill mutates per person |
 
-## Run it
+*Safety boundary: Everything in the simulated world is fictional, nothing touches real systems, and the trainee's camera preview never leaves their browser.*
+
+---
+
+## Try It Live
+
+**App:** [https://pretext-drill.vercel.app](https://pretext-drill.vercel.app)
+
+1. Open `/join`, enter your name, and pick a persona (or add your GitHub & LinkedIn for **Dare mode**).
+2. Your simulated work desktop opens (mail, chat, calendar, Meet, terminal, browser) with a quick briefing.
+3. Within ~1 minute, the recruiter's email, DM, calendar invite, and incoming call arrive. Join the call.
+4. Decide whether to **run the take-home (`setup.sh`)** or **report it to security**.
+5. Watch Holo's side live on `/stage?drill=<id>` (keys `1`–`4` and `L` for leaderboard), or view both sides together on `/split/<id>`.
+
+*Note: Live Holo sessions ran from the team's tunnel during the 28 Nov 2026 hackathon. If the live tunnel is offline, run it locally below—without API keys, every screen replays cached Holo runs seamlessly.*
+
+---
+
+## Run Locally
 
 ```powershell
 uv sync
