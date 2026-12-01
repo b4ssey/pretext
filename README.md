@@ -1,4 +1,4 @@
-<p align="center"><img src="app/static/logo.png" alt="Pretext" width="420"></p>
+<p align="center"><img src="app/static/logo_2.png" alt="Pretext" width="420"></p>
 <h1 align="center">Pretext</h1>
 
 <p align="center">
